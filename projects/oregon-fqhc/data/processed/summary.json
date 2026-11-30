@@ -1,10 +1,10 @@
 {
-  "site_count": 298,
+  "site_count": 303,
   "organization_count": 33,
   "matched_organization_count": 31,
   "patient_data_organization_count": 31,
-  "patient_data_site_count": 290,
-  "site_patient_coverage": 0.9731543624161074,
+  "patient_data_site_count": 295,
+  "site_patient_coverage": 0.9735973597359736,
   "organization_patient_coverage": 0.9393939393939394,
   "reported_organization_patient_total": 646289.0,
   "complete_payer_organization_count": 30,
@@ -87,9 +87,9 @@
         "reconciliation": "outside_configured_h80_uds_scope"
       }
     ],
-    "site_patient_coverage_numerator": 290,
-    "site_patient_coverage_denominator": 298,
-    "site_patient_coverage": 0.9731543624161074,
+    "site_patient_coverage_numerator": 295,
+    "site_patient_coverage_denominator": 303,
+    "site_patient_coverage": 0.9735973597359736,
     "organization_patient_coverage_numerator": 31,
     "organization_patient_coverage_denominator": 33,
     "organization_patient_coverage": 0.9393939393939394,

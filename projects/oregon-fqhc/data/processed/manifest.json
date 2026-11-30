@@ -1,6 +1,6 @@
 {
-  "site_source_date": "2026-11-22",
-  "site_source_age_days_at_build": 1,
+  "site_source_date": "2026-11-30",
+  "site_source_age_days_at_build": 0,
   "site_freshness_status_at_build": "normal",
   "provenance_warnings": [],
   "uds_reporting_year": 2024,
@@ -8,20 +8,20 @@
   "sources": {
     "hrsa_sites.xlsx": {
       "url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.xlsx",
-      "sha256": "15d45e1596fd5979352de0108ed0630ce5765cf71a42fc7c454afb3dae298f9f"
+      "sha256": "b0f13ab1b6fc3bf6443334832185cc759efea95ef9bd34b469fa90c274ff8a68"
     },
     "uds_2024.xlsx": {
       "url": "https://data.hrsa.gov/DataDownload/StaticDocuments/H80-2024.xlsx",
       "sha256": "b33988f1b3368aeb9838b119562240ef391f1fb82938750b319ea19e79384437"
     }
   },
-  "built_at_utc": "2026-11-23T14:06:21.419060+00:00",
+  "built_at_utc": "2026-11-30T14:06:38.991721+00:00",
   "source_mode": "downloaded_this_run",
-  "retrieved_at_utc": "2026-11-23T14:06:21.419072+00:00",
+  "retrieved_at_utc": "2026-11-30T14:06:38.991732+00:00",
   "outputs": {
-    "oregon_sites.csv": "6a0f1aea2c66a10dac108b0fc32588ea8ebac359e6c7011da3cc4e2b15807622",
-    "oregon_sites_joined.csv": "501516671f35f1fcf978e4701579a161baab9bd3cc39f3171e8c944e94d11de5",
+    "oregon_sites.csv": "09627533cdb83b2a76466c2441fb17790d2e1c8b0eadbd80e891f6e8b8b19ab5",
+    "oregon_sites_joined.csv": "044677ea42266668932f5afe29cb1e792b295f0a573425d38a5922f4b734da98",
     "organizations.csv": "8a8ee6f065648fa08336d0f382a0e7ed61b594910b3cd7b4797fa273644cb142",
-    "summary.json": "e617b8dbf21727e60f6a087911d1e811656e2e76307848b20261360474fb4a1d"
+    "summary.json": "bdc6dd6dd24ee728d1d4acd64a05e9f423287b6d75874041c7deb04fd00b50eb"
   }
 }
